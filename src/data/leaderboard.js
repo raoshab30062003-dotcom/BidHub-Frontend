@@ -1,0 +1,58 @@
+const leaderboard = [
+  {
+    id: 1,
+    name: "Rahul Sharma",
+    username: "@rahul_sharma",
+    totalBids: 145,
+    wins: 32,
+    points: 9850,
+    avatar: "https://i.pravatar.cc/150?img=12",
+  },
+  {
+    id: 2,
+    name: "Amit Verma",
+    username: "@amit_verma",
+    totalBids: 128,
+    wins: 28,
+    points: 9200,
+    avatar: "https://i.pravatar.cc/150?img=11",
+  },
+  {
+    id: 3,
+    name: "Priya Singh",
+    username: "@priya_singh",
+    totalBids: 116,
+    wins: 25,
+    points: 8750,
+    avatar: "https://i.pravatar.cc/150?img=47",
+  },
+  {
+    id: 4,
+    name: "Karan Mehta",
+    username: "@karan_mehta",
+    totalBids: 98,
+    wins: 21,
+    points: 7900,
+    avatar: "https://i.pravatar.cc/150?img=13",
+  },
+  {
+    id: 5,
+    name: "Neha Gupta",
+    username: "@neha_gupta",
+    totalBids: 87,
+    wins: 18,
+    points: 7200,
+    avatar: "https://i.pravatar.cc/150?img=44",
+  },
+  {
+    id: 6,
+    name: "Vikas Yadav",
+    username: "@vikas_yadav",
+    totalBids: 76,
+    wins: 15,
+    points: 6500,
+    avatar: "https://i.pravatar.cc/150?img=14",
+  },
+];
+
+export default leaderboard;
